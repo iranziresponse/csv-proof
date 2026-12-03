@@ -1,0 +1,9 @@
+Order ID , Customer ,Phone,Amount,Note
+00041, Example Shop A ,0700000001,-12.50,refund
+00041,Example Shop A,0700000001,-12.50,refund
+00042,Example Shop B,0700000002,80.00,"said ""urgent"", call first"
+,,,,
+00043,Example Shop C ,0700000003,15.00,=1+1
+
+00044,Example Shop D,0700000004,22.00,paid
+00042,Example Shop B,0700000002,80.00,"said ""urgent"", call first"
