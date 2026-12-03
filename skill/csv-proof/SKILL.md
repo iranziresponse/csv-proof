@@ -6,8 +6,8 @@ description: Clean client CSV files (trim whitespace, remove blank and exact dup
 # CSV Proof
 
 Run the bundled script for all cleaning. Do not clean rows by hand or retype data.
-It needs Python 3 (tested with 3.14), uses only the standard library and makes no
-network requests. Below, `csv_proof.py` means `scripts/csv_proof.py` in this skill folder.
+It needs Python 3.9 or later, uses only the standard library and makes no network
+requests. Below, `csv_proof.py` means `scripts/csv_proof.py` in this skill folder.
 
 ## 1. Agree the rules
 

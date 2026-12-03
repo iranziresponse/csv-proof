@@ -1,4 +1,4 @@
-# Agensi listing draft (not part of the zip, not yet submitted)
+# Agensi listing (not part of the zip)
 
 ## Title
 
@@ -26,8 +26,9 @@ check. CSV Proof gives you the list.
 - Packages a ZIP only after you confirm you reviewed it
 - Rebuilds the delivery from the original file and compares it byte for byte
 
-One Python script using only the standard library (tested with Python 3.14). No
-extra packages, no API keys and no network requests.
+One Python script using only the standard library, tested with Python 3.9 and
+3.14 on Linux, Windows and macOS. No extra packages, no API keys and no network
+requests.
 
 **What it does not do:** date repair, fuzzy matching, merging, XLSX files or
 checking that the data is true. Input is UTF-8 CSV, up to 100,000 rows per file.

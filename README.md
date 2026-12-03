@@ -12,7 +12,8 @@ Clean a client's CSV and hand over evidence of exactly what changed.
 - Packages a ZIP only after a named review
 - Rebuilds that ZIP from the original file to check it, byte for byte
 
-One Python file, standard library only, no network requests.
+One Python file, standard library only, no network requests. Needs Python 3.9 or
+later; tested on Linux, Windows and macOS.
 
 ![Sample run](agensi/media/screenshot.png)
 
