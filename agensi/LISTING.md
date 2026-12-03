@@ -1,8 +1,10 @@
 # Agensi listing (not part of the zip)
 
+Submitted as a free listing on 2026-12-03.
+
 ## Title
 
-CSV Proof: clean client spreadsheets with every row accounted for
+CSV Proof: clean spreadsheets with every row accounted for
 
 ## Price
 
